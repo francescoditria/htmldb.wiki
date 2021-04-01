@@ -1,4 +1,4 @@
-## Examples of commands
+## Examples of commands (in the GUI Interface)
 `create database test`<br>
 `show databases`<br>
 `use test`<br>
